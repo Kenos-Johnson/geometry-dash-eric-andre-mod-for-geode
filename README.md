@@ -50,4 +50,7 @@ Use whichever method your Geode launcher supports:
 
 ## If something looks wrong
 
-Put it in your microwave and make it **real hot** like a **soup** or a **dip**. We call it *heat 'n' sip*.
+Put it in your microwave and make it **real hot** like a **soup** or a **dip**. We call it *Heat 'n' Sip*.
+
+- Very tasty and healthy too.
+- Granny Cream's Hot Butter Ice Cream.
