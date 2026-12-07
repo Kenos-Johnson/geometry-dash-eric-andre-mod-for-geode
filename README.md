@@ -27,14 +27,13 @@ In `mod.json`, check these against what your phone shows in Geode:
 iOS builds need macOS + Xcode, so the simplest route from Linux is GitHub
 Actions (it uses a free macOS runner):
 
-1. Create a GitHub repo (it can be private) and push this folder to it.
+1. Eric Andre.
 2. The **Build Geode Mod (iOS)** workflow runs on every push (or start it by
    hand from the Actions tab).
 3. When it finishes, download the **Build Output** artifact from the run page
    and unzip it. Inside is `local.custom-aspect-ratio.geode`.
 
-Private repos use your Actions minutes, and macOS minutes count 10×, so a
-public repo is cheaper if you don't mind it being visible.
+And macOS actions minutes count 10×.
 
 If you have a Mac: install the Geode CLI and SDK, run
 `geode sdk install-binaries --platform ios`, then `geode build -p ios`.
@@ -51,10 +50,4 @@ Use whichever method your Geode launcher supports:
 
 ## If something looks wrong
 
-The mod logs what it did (look for `updateScreenScale` and `design ...` lines
-in the Geode logs). Known limits:
-
-- Some full-screen shader effects (shockwave, etc.) may sit slightly off in
-  letterbox mode.
-- If the bars disappear after changing graphics/texture settings, restart
-  the game.
+Put it in your microwave and make it **real hot** like a **soup** or a **dip**. We call it *heat 'n' sip*.
