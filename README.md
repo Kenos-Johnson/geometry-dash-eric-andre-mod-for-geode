@@ -1,7 +1,9 @@
-# Custom Aspect Ratio (personal Geode mod, iOS)
+# Eric Andre Mod (personal Geode mod, iOS)
 
 Makes Geometry Dash run at a chosen aspect ratio (default **3:2**), either
-letterboxed with black bars or stretched to fill the screen.
+letterboxed with black bars or stretched to fill the screen. 
+I vibecoded the FUCK out of this, so it will not be on the official
+Geode mod index. Sorry for doing that. You might find it useful, though.
 
 Settings (in Geode's mod settings, restart the game after changing them):
 
