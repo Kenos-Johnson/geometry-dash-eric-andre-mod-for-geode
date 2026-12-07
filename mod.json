@@ -1,0 +1,56 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"ios": "2.2091"
+	},
+	"id": "local.custom-aspect-ratio",
+	"name": "Custom Aspect Ratio",
+	"version": "v1.0.0",
+	"developer": "Local",
+	"description": "Forces the game to render at a chosen aspect ratio (default 3:2), letterboxed or stretched.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"description": "Turn the aspect ratio override on or off.",
+			"default": true,
+			"requires-restart": true
+		},
+		"aspect": {
+			"type": "string",
+			"name": "Aspect Ratio",
+			"description": "Aspect ratio the game should run at. Pick <cy>Custom</c> to use the width/height values below.",
+			"default": "3:2",
+			"one-of": ["3:2", "4:3", "16:10", "16:9", "2:1", "Custom"],
+			"requires-restart": true
+		},
+		"custom-width": {
+			"type": "float",
+			"name": "Custom Width",
+			"description": "Width part of the ratio. Only used when Aspect Ratio is <cy>Custom</c>.",
+			"default": 3.0,
+			"min": 0.1,
+			"max": 100.0,
+			"control": { "slider": false, "arrows": false },
+			"requires-restart": true
+		},
+		"custom-height": {
+			"type": "float",
+			"name": "Custom Height",
+			"description": "Height part of the ratio. Only used when Aspect Ratio is <cy>Custom</c>.",
+			"default": 2.0,
+			"min": 0.1,
+			"max": 100.0,
+			"control": { "slider": false, "arrows": false },
+			"requires-restart": true
+		},
+		"mode": {
+			"type": "string",
+			"name": "Fit Mode",
+			"description": "<cy>Letterbox</c>: keep correct proportions and fill the rest of the screen with black bars.\n<cy>Stretch</c>: the game runs at the chosen ratio but is stretched to fill the whole screen.",
+			"default": "Letterbox",
+			"one-of": ["Letterbox", "Stretch"],
+			"requires-restart": true
+		}
+	}
+}
